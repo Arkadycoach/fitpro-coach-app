@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Мой прогресс - FitPro</title>
+    <meta name="description" content="Отслеживание прогресса тренировок">
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #1a365d;
+            --primary-light: #2d5986;
+            --secondary-color: #2d5986;
+            --accent-color: #3182ce;
+            --success-color: #38a169;
+            --warning-color: #d69e2e;
+            --error-color: #e53e3e;
+            --text-primary: #1a202c;
+            --text-secondary: #4a5568;
+            --text-light: #718096;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f7fafc;
+            --bg-light: #edf2f7;
+            --border-color: #e2e8f0;
+        }
+        
+        .card {
+            @apply bg-white rounded-2xl shadow-lg border border-[var(--border-color)] p-6;
+        }
+        
+        .card-compact {
+            @apply bg-white rounded-xl shadow-md border border-[var(--border-color)] p-4;
+        }
+        
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[var(--primary-light)] transition-all duration-200 shadow-md hover:shadow-lg;
+        }
+        
+        .btn-secondary {
+            @apply bg-gray-100 text-[var(--text-primary)] px-6 py-3 rounded-xl font-semibold hover:bg-gray-200 transition-all duration-200 border border-gray-300;
+        }
+        
+        .nav-link {
+            @apply px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200;
+        }
+        
+        .nav-link.active {
+            @apply bg-white text-[var(--primary-color)] shadow-sm;
+        }
+        
+        .nav-link:not(.active) {
+            @apply text-gray-600 hover:text-gray-900;
+        }
+        
+        .metric-card {
+            @apply bg-white rounded-2xl shadow-lg border border-[var(--border-color)] p-6;
+        }
+        
+        .mobile-container {
+            @apply px-4 sm:px-6 lg:px-8;
+        }
+        
+        .mobile-safe-area {
+            padding-top: env(safe-area-inset-top);
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+        
+        .input-field {
+            @apply w-full px-4 py-3 border-2 border-[var(--border-color)] rounded-xl focus:outline-none focus:ring-0 focus:border-[var(--accent-color)] transition-all duration-200 bg-white;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel" src="utils/storage.js"></script>
+    <script type="text/babel" src="utils/auth.js"></script>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/ClientProgress.js"></script>
+    <script type="text/babel" src="client-progress-app.js"></script>
+</body>
+</html>

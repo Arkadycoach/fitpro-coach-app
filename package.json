@@ -1,0 +1,42 @@
+{
+  "name": "fitpro-coach-app",
+  "version": "1.0.0",
+  "description": "Professional fitness coaching platform for trainers and clients",
+  "main": "index-online.html",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "dev": "python -m http.server 8080",
+    "build": "echo 'Static site - no build needed'",
+    "deploy": "echo 'Deploy to Netlify via GitHub'"
+  },
+  "keywords": [
+    "fitness",
+    "coaching",
+    "workout",
+    "training",
+    "supabase",
+    "react"
+  ],
+  "author": "FitPro Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/fitpro-coach-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/fitpro-coach-app/issues"
+  },
+  "homepage": "https://your-site-name.netlify.app",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "chart.js": "^4.4.0"
+  },
+  "devDependencies": {
+    "@babel/standalone": "^7.23.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

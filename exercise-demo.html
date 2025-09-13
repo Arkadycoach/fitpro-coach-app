@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Демо карточки упражнения - FitPro</title>
+    <meta name="description" content="Демонстрация карточки упражнения с описанием и встроенным видео">
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #1a365d;
+            --primary-light: #2d5986;
+            --secondary-color: #edf2f7;
+            --accent-color: #3182ce;
+            --success-color: #38a169;
+            --warning-color: #ed8936;
+            --text-primary: #2d3748;
+            --text-secondary: #718096;
+            --text-light: #a0aec0;
+            --border-color: #e2e8f0;
+            --bg-light: #f7fafc;
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply px-6 py-3 bg-[var(--primary-color)] text-white rounded-lg font-medium hover:bg-[var(--primary-light)] transform hover:scale-105 transition-all duration-200 shadow-md;
+        }
+        
+        .btn-secondary {
+            @apply px-6 py-3 bg-white text-[var(--text-primary)] border-2 border-[var(--border-color)] rounded-lg font-medium hover:border-[var(--accent-color)] hover:text-[var(--accent-color)] transition-all duration-200;
+        }
+        
+        .card {
+            @apply bg-white rounded-2xl shadow-lg border border-[var(--border-color)] p-8 hover:shadow-xl transition-all duration-300;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel" src="components/ComprehensiveExerciseCard.js"></script>
+    <script type="text/babel" src="exercise-demo-app.js"></script>
+</body>
+</html>

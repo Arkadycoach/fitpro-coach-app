@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Библиотека упражнений - FitPro</title>
+    <meta name="description" content="Библиотека упражнений с описаниями и техникой выполнения">
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #1a365d;
+            --primary-light: #2d5986;
+            --secondary-color: #edf2f7;
+            --accent-color: #3182ce;
+            --success-color: #38a169;
+            --warning-color: #ed8936;
+            --text-primary: #2d3748;
+            --text-secondary: #718096;
+            --text-light: #a0aec0;
+            --border-color: #e2e8f0;
+            --bg-light: #f7fafc;
+            --bg-dark: #1a202c;
+            --sidebar-bg: #2d3748;
+            --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply px-6 py-3 bg-[var(--primary-color)] text-white rounded-lg font-medium hover:bg-[var(--primary-light)] transform hover:scale-105 transition-all duration-200 shadow-md;
+        }
+        
+        .btn-secondary {
+            @apply px-6 py-3 bg-white text-[var(--text-primary)] border-2 border-[var(--border-color)] rounded-lg font-medium hover:border-[var(--accent-color)] hover:text-[var(--accent-color)] transition-all duration-200;
+        }
+        
+        .card {
+            @apply bg-white rounded-2xl shadow-lg border border-[var(--border-color)] p-8 hover:shadow-xl transition-all duration-300;
+        }
+        
+        .card-compact {
+            @apply bg-white rounded-xl border border-[var(--border-color)] p-6 hover:shadow-md transition-all duration-200;
+        }
+        
+        .input-field {
+            @apply w-full px-4 py-3 border-2 border-[var(--border-color)] rounded-xl focus:outline-none focus:ring-0 focus:border-[var(--accent-color)] transition-all duration-200 bg-white;
+        }
+        
+        .mobile-header {
+            @apply sticky top-0 bg-white border-b border-[var(--border-color)] z-40 px-4 py-3;
+        }
+        
+        .mobile-container {
+            @apply px-4 pb-20 sm:px-6 sm:pb-6;
+        }
+    }
+    
+    @layer utilities {
+        .touch-friendly {
+            @apply min-h-[44px] min-w-[44px];
+        }
+        
+        .mobile-safe-area {
+            padding-bottom: env(safe-area-inset-bottom);
+            padding-top: env(safe-area-inset-top);
+        }
+        
+        .android-back-support {
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel" src="utils/storage.js"></script>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Modal.js"></script>
+    <script type="text/babel" src="components/ConfirmModal.js"></script>
+    <script type="text/babel" src="components/SuccessModal.js"></script>
+    <script type="text/babel" src="components/ErrorModal.js"></script>
+    <script type="text/babel" src="components/StrengthParams.js"></script>
+    <script type="text/babel" src="components/CardioParams.js"></script>
+    <script type="text/babel" src="components/ExerciseForm.js"></script>
+    <script type="text/babel" src="components/ExerciseLibrary.js"></script>
+    <script type="text/babel" src="exercise-library-app.js"></script>
+</body>
+</html>

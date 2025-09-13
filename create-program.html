@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Создать программу - FitPro</title>
+    <meta name="description" content="Создание новой программы тренировок для клиентов">
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #f1f5f9;
+            --accent-color: #10b981;
+            --text-primary: #1e293b;
+            --text-secondary: #64748b;
+            --border-color: #e2e8f0;
+            --bg-light: #f8fafc;
+            --mobile-padding: 16px;
+            --mobile-gap: 12px;
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply px-4 py-3 sm:px-6 bg-[var(--primary-color)] text-white rounded-lg hover:opacity-90 transition-all duration-200 touch-friendly text-sm sm:text-base;
+        }
+        
+        .btn-secondary {
+            @apply px-4 py-3 sm:px-6 bg-[var(--secondary-color)] text-[var(--text-primary)] rounded-lg hover:bg-gray-200 transition-all duration-200 touch-friendly text-sm sm:text-base;
+        }
+        
+        .card {
+            @apply bg-white rounded-xl shadow-sm border border-[var(--border-color)] p-4 sm:p-6;
+        }
+        
+        .input-field {
+            @apply w-full px-3 py-3 sm:px-4 border border-[var(--border-color)] rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] focus:border-transparent text-base;
+        }
+        
+        .mobile-header {
+            @apply sticky top-0 bg-white border-b border-[var(--border-color)] z-40 px-4 py-3;
+        }
+        
+        .mobile-container {
+            @apply px-4 pb-20 sm:px-6 sm:pb-6;
+        }
+    }
+    
+    @layer utilities {
+        .touch-friendly {
+            @apply min-h-[44px] min-w-[44px];
+        }
+        
+        .mobile-safe-area {
+            padding-bottom: env(safe-area-inset-bottom);
+            padding-top: env(safe-area-inset-top);
+        }
+        
+        .android-back-support {
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Modal.js"></script>
+    <script type="text/babel" src="components/ProgramCreator.js"></script>
+    <script type="text/babel" src="components/ProgramBuilder.js"></script>
+    <script type="text/babel" src="components/ExerciseItem.js"></script>
+    <script type="text/babel" src="components/ExerciseLibraryPanel.js"></script>
+    <script type="text/babel" src="components/ExerciseModal.js"></script>
+    <script type="text/babel" src="utils/storage.js"></script>
+    <script type="text/babel" src="utils/auth.js"></script>
+    <script type="text/babel" src="create-program-app.js"></script>
+</body>
+</html>
